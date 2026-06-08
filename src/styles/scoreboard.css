@@ -1,0 +1,81 @@
+/* Score Box Container */
+.score-box {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+/* Individual Score Item */
+.score-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px 50px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.score-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-5px);
+}
+
+.score-item h3 {
+  margin: 0 0 15px 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.score-value {
+  margin: 0;
+  color: white;
+  font-size: 48px;
+  font-weight: bold;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .score-box {
+    gap: 40px;
+    margin-bottom: 30px;
+  }
+
+  .score-item {
+    padding: 20px 35px;
+  }
+
+  .score-item h3 {
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .score-value {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 400px) {
+  .score-box {
+    gap: 25px;
+  }
+
+  .score-item {
+    padding: 15px 25px;
+  }
+
+  .score-item h3 {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+
+  .score-value {
+    font-size: 28px;
+  }
+}
